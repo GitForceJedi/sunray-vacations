@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">SunrayVacations</string>
+    <string name="app_name_spaced">Sunray Vacations</string>
+    <string name="app_name_caps">SUNRAY VACATIONS</string>
+    <string name="vacation_button_text">View Vacations</string>
+    <string name="add_vacation">Add Vacation</string>
+    <string name="add_excursion">Add Excursion</string>
+    <string name="vacation_details">Vacation Details</string>
+    <string name="excursion_details">Excursion Details</string>
+    <string name="vacation_title_hint">Vacation Title</string>
+    <string name="vacation_hotel_hint">Vacation Hotel</string>
+    <string name="excursion_title_hint">Excursion Title</string>
+    <string name="hotel_name_hint">Hotel Name</string>
+    <string name="end_date_hint">End Date (MM/DD/YYYY)</string>
+    <string name="start_date_hint">Start Date (MM/DD/YYY)</string>
+    <string name="save_vacation">Save Vacation</string>
+    <string name="save_excursion">Save Excursion</string>
+    <string name="delete_vacation">Delete Vacation</string>
+    <string name="delete_excursion">Delete Excursion</string>
+    <string name="enter">Enter / Login</string>
+    <string name="start_to_end">Start Date - End Date</string>
+    <string name="start_alert">Set Start Date Alert</string>
+    <string name="end_alert">Set End Date Alert</string>
+    <string name="share">Share Vacation</string>
+    <string name="vacation_list">Vacation List</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="retype">Retype Password</string>
+    <string name="email">Email Address</string>
+</resources>

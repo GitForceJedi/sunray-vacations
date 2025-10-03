@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/vacationDetailsLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp"
+    android:clipToPadding="false"
+    tools:context=".Activities.VacationDetails">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/vacationDetailsToolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_marginStart="-24dp"
+        android:layout_marginEnd="-24dp"
+        android:background="@color/highlight"
+        android:title="@string/vacation_details"
+        android:titleTextColor="@android:color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.ActionBar" />
+
+    <EditText
+        android:id="@+id/vacationTitleInput"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/vacation_title_hint"
+        android:backgroundTint="@color/highlight"
+        android:textColor="@color/highlight"
+        android:textColorHint="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/vacationDetailsToolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/vacationHotelInput"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/hotel_name_hint"
+        android:backgroundTint="@color/highlight"
+        android:textColor="@color/highlight"
+        android:textColorHint="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/vacationTitleInput"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/vacationStartInput"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/start_date_hint"
+        android:focusable="false"
+        android:clickable="true"
+        android:backgroundTint="@color/highlight"
+        android:textColor="@color/highlight"
+        android:textColorHint="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/vacationHotelInput"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/vacationEndInput"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/end_date_hint"
+        android:focusable="false"
+        android:clickable="true"
+        android:backgroundTint="@color/highlight"
+        android:textColor="@color/highlight"
+        android:textColorHint="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/vacationStartInput"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"/>
+    <CheckBox
+        android:id="@+id/alertStartCheckbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/start_alert"
+        android:textColor="@color/highlight"
+        app:buttonTint="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/vacationEndInput"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="8dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"/>
+
+    <CheckBox
+        android:id="@+id/alertEndCheckbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/end_alert"
+        android:textColor="@color/highlight"
+        app:buttonTint="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/alertStartCheckbox"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/excursionListTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Excursions:"
+        android:textColor="@color/highlight"
+        app:layout_constraintTop_toBottomOf="@id/alertEndCheckbox"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/excursionRecyclerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@+id/excursionListTitle"
+        app:layout_constraintBottom_toTopOf="@+id/saveVacationButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/addExcursionFab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="120dp"
+        android:backgroundTint="@color/highlight"
+        android:contentDescription="@string/add_excursion"
+        app:layout_constraintBottom_toTopOf="@+id/saveVacationButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@android:drawable/ic_input_add" />
+
+    <Button
+        android:id="@+id/saveVacationButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="212dp"
+        android:backgroundTint="@color/highlight"
+        android:text="@string/save_vacation"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/alertEndCheckbox" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
